@@ -15,6 +15,25 @@ Diabetic retinopathy is an eye condition associated with diabetes that can lead 
 
 RetinaAI explores how deep learning can assist in classifying retinal images into five diabetic retinopathy severity levels.
 
+## Application Preview
+
+Explore the RetinaAI web application through the screenshots below.
+
+### Homepage
+![RetinaAI Homepage](screenshorts/homepage.png)
+
+### Project Overview
+![Project Overview](screenshorts/project-overview.png)
+
+### Model Analysis
+![Model Analysis](screenshorts/model-analysis.png)
+
+### Image Upload
+![Image Upload](screenshorts/image-upload.png)
+
+### Prediction Result
+![Prediction Result](screenshorts/prediction-result.png)
+
 **Key objectives:**
 - Develop a deep learning image classification model.
 - Explore semi-supervised learning using labelled and unlabelled images.
