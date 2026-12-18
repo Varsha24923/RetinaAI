@@ -1,5 +1,12 @@
 # RetinaAI
+
 ### Semi-Supervised Learning Framework for Diabetic Retinopathy Detection
+
+![Python](https://img.shields.io/badge/Python-3.11-blue?logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-Deep%20Learning-ee4c2c?logo=pytorch&logoColor=white)
+![React](https://img.shields.io/badge/React-Frontend-61DAFB?logo=react&logoColor=black)
+![FastAPI](https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-Build%20Tool-646CFF?logo=vite&logoColor=white)
 
 RetinaAI is a deep learning research project that explores the use of supervised and semi-supervised learning techniques to classify diabetic retinopathy from retinal images.
 
@@ -8,6 +15,7 @@ The project uses **EfficientNet-B0** as its backbone and compares multiple learn
 It also includes a web application built with React and FastAPI, allowing users to upload retinal images and view model predictions.
 
 ---
+
 
 ## Project Overview
 
