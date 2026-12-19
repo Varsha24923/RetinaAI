@@ -15,7 +15,9 @@ The project uses **EfficientNet-B0** as its backbone and compares multiple learn
 It also includes a web application built with React and FastAPI, allowing users to upload retinal images and view model predictions.
 
 ---
+## System Architecture
 
+See [ARCHITECTURE.md](ARCHITECTURE.md) for the complete system workflow and architecture diagram.
 
 ## Project Overview
 
